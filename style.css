@@ -45,32 +45,32 @@
     align-items: center; 
     gap: 16px;
     margin: 4px 0;
-    background-color: white;
+    /*background-color: white;*/
     
     /*borders and styling around search results*/
-    border: medium solid gray;
+    /*border: medium solid gray;
     border-radius: 10px;
     padding: 1%;
-    margin: 1%;
+    margin: 1%;*/
   }
 
 .enrollment-item {
     /*borders and styling around search results*/
-    border: medium solid gray;
+    /*border: medium solid gray;
     border-radius: 10px;
     background-color: white;
     padding: 1%;
-    margin: 1%;
+    margin: 1%;*/
 }
 
 /*make result dynamically shift on hover*/
 /*https://www.w3schools.com/cssref/sel_hover.php*/
 /*https://www.geeksforgeeks.org/css/how-to-change-the-cursor-on-hovering-in-css/*/
-.row:hover {
-    cursor: pointer;
-    /*TODO: not sure how to make the actual text itself inherit the hover pointer*/
-    background-color: gray;
-}
+/*.row:hover {*/
+/*    cursor: pointer;*/
+/*    /*TODO: not sure how to make the actual text itself inherit the hover pointer*/*/
+/*    background-color: gray;*/
+/*}*/
 
   .sidebar-icons {
     list-style: none;
@@ -97,8 +97,8 @@
 .tooltipWord {
   position: relative;
   display: inline-block;
-  border-bottom: 3px dotted black;
-  cursor: pointer;
+  /*border-bottom: 3px dotted black;*/
+/*  cursor: pointer;*/
 }
 
 .tooltipText {
@@ -119,10 +119,10 @@
   transition: opacity 0.5s;
 }
 
-.tooltipWord:hover .tooltipText {
-  visibility: visible;
-  opacity: 1;
-}
+/*.tooltipWord:hover .tooltipText {*/
+/*  visibility: visible;*/
+/*  opacity: 1;*/
+/*}*/
 
   header h1 {
     margin: 0;
