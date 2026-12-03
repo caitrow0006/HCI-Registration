@@ -54,19 +54,19 @@ async function searchBtnOnClick(){
   const wishlistSelect = document.getElementById("wishlist-search-select");
 
   //entered into both input boxes
-  if(titleInput != "" && crnInput != ""){
+   if(titleInput != "" && crnInput != ""){
     
-    const closeError = document.getElementById("close-error-dialog")
-    errorTesxt.textContent = ("You have entered a Course Title and CRN --- Please only enter one");
+  //   const closeError = document.getElementById("close-error-dialog")
+  //   errorTesxt.textContent = ("You have entered a Course Title and CRN --- Please only enter one");
     
-    errorPop.showModal();
+  //   errorPop.showModal();
 
 
-    closeError.onclick = async () => {
-      errorPop.close()
-    };
-    return;
-  }
+  //   closeError.onclick = async () => {
+  //     errorPop.close()
+  //   };
+      return;
+    }
   
   if (wishlistSelect) {
     wishlistSelect.value = "default";
@@ -196,11 +196,11 @@ async function renderCurEnrollments() {
         dropMessage.textContent = `Are you sure you want to drop ${s.course.title}?`
 
         //display the dialog
-        dropDialog.showModal();
+        // dropDialog.showModal();
 
         //Confirmed drop
-        confirmDrop.onclick = async () => {
-          //call api to drop id
+        // confirmDrop.onclick = async () => {
+        //   //call api to drop id
           success = await apiPost("/drop", [Number(s.course.id)]);
           
           //rerender current courses after drop
@@ -211,10 +211,10 @@ async function renderCurEnrollments() {
 
           dropDialog.close();
 
-        }
-        cancelDrop.onclick = async () => {
-          dropDialog.close();
-        }
+       // }
+        // cancelDrop.onclick = async () => {
+        //   dropDialog.close();
+        // }
     }
 
     row.appendChild(theDropButton)
